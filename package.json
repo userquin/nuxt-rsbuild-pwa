@@ -1,0 +1,34 @@
+{
+  "name": "nuxt-rsbuild",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@unplugin-pwa/core": "https://pkg.pr.new/@unplugin-pwa/core@ec3f643",
+    "@unplugin-pwa/inspector": "https://pkg.pr.new/@unplugin-pwa/core@ec3f643",
+    "@unplugin-pwa/rsbuild": "https://pkg.pr.new/@unplugin-pwa/rsbuild@c06c452",
+    "@vite-pwa/nuxt": "^2.0.5",
+    "@vite-pwa/nuxt-core": "^2.0.5",
+    "@vite-pwa/workbox-build": "https://pkg.pr.new/@vite-pwa/workbox-build@374964d",
+    "@vite-pwa/workbox-swkit": "https://pkg.pr.new/@vite-pwa/workbox-swkit@374964d",
+    "@vite-pwa/workbox-window": "https://pkg.pr.new/@vite-pwa/workbox-window@374964d",
+    "nuxt": "^4.7.1",
+    "ofetch": "^1.5.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "^4.4.0",
+    "@nuxt/kit": "4.7.1",
+    "@nuxt/rsbuild-builder": "^4.7.1",
+    "@rsbuild/core": "^2.4.0",
+    "@types/node": "^26.6.12",
+    "verkit": "^0.5.0"
+  }
+}
