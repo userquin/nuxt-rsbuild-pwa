@@ -1,5 +1,5 @@
 {
-  "name": "nuxt-rsbuild",
+  "name": "nuxt-rsbuild-pwa",
   "type": "module",
   "private": true,
   "scripts": {
